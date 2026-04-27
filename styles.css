@@ -1,0 +1,106 @@
+.link-wrap ul {
+  display: flex;
+}
+.t1 {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+}
+.t2 {
+  padding: 5px;
+  font-size: 10px;
+  list-style: none;
+}
+.t3 {
+  text-align: center;
+}
+.card-wrap {
+  width: 400px;
+  border-radius: 20px;
+  margin: 10px;
+  background-color: white;
+
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s ease;
+  justify-content: space-around;
+
+  overflow: hidden;
+}
+.card-wrap:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+}
+
+.title {
+  text-align: center;
+  font-weight: bold;
+  font-size: 20px;
+  padding: 10px;
+}
+.t4 {
+  font-weight: bold;
+}
+.t5 {
+  font-weight: bold;
+  padding: 5px;
+  margin: 5px;
+  text-decoration: underline;
+  justify-content: space-between;
+  display: flex;
+}
+.t6 {
+  display: flex;
+  padding: 40px;
+  margin: 5px;
+}
+.t7 {
+  font-size: 30px;
+  font-weight: bold;
+}
+.t8 {
+  display: flex;
+  justify-content: space-around;
+}
+@media (max-width: 900px) {
+  .t8 {
+    flex-direction: column;
+  }
+}
+.t9 {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-position: center;
+  object-fit: cover;
+  margin: 20px;
+}
+.t10 {
+  padding: 10px;
+  margin: 5px;
+}
+.t11 {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  justify-content: space-around;
+  margin-top: 70px;
+  margin-bottom: 70px;
+}
+.t12 {
+  font-size: 10px;
+}
+.t13 {
+  padding: 10px;
+}
+.yellow {
+  color: yellow;
+}
+.t14 {
+  padding: 5px;
+  list-style: none;
+  display: flex;
+}
+.t15 {
+  display: flex;
+  justify-content: space-between;
+}
